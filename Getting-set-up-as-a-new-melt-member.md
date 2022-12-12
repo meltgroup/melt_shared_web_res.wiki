@@ -26,3 +26,5 @@ After creating a new pull request:
 6. Submit pull request for review
 
 Naming convention throughout is `snake_case`
+
+Once done you should look something like [this](https://www.coppelia.io/melt_members/duncan_stoddard)
