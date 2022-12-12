@@ -2,7 +2,7 @@ You will need to complete the following steps in order to feature on the melt we
 
 After creating a new pull request:
 
-1. Add a black and white headshot to [this directory](https://github.com/meltgroup/melt_shared_web_res/tree/main/images/melt_headshots). If possible please try to match the dimensions of the existing images. If using imagemagik you can use the following: `mogrify -resize '400x400!' -colorspace Gray -quality 75 *.jpg`
+1. Add a black and white headshot to [this directory](https://github.com/meltgroup/melt_shared_web_res/tree/main/images/melt_headshots). If possible please try to match the dimensions of the existing images. If using [imagemagick](https://imagemagick.org/index.php) you can use the following: `mogrify -resize '400x400!' -colorspace Gray -quality 75 *.jpg`
 
 2. Add a more zoomed out shot to [this directory](https://github.com/meltgroup/melt_shared_web_res/tree/main/images/melt_members). If possible please try to match the dimensions of the existing images. If using imagemagik you can use the following: `mogrify -resize 600 -quality 75 *.jpg`
 
